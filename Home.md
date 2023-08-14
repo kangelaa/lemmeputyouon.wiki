@@ -1,0 +1,1 @@
+In progress: JS webapp designed to enable users to identify their most niche songs/artists via popularity and consumption data from the Spotify API and turn this data into captivating, shareable pages.
